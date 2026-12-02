@@ -24680,9 +24680,9 @@
       "description": "5K + 1K run doubling as a community toy drive.",
       "start": "2026-12-19T08:00:00-06:00",
       "end": "",
-      "venue": "",
+      "venue": "West Side Park",
       "city": "McAllen",
-      "address": "South Ware Rd area, McAllen, TX",
+      "address": "West Side Park, McAllen, TX",
       "category": "run",
       "price": "",
       "url": "https://findarace.com/",
@@ -24692,7 +24692,7 @@
       "verified": false,
       "organization": "WebSearch (findarace.com) — weekly sweep 2026-11-15",
       "county": "Hidalgo",
-      "confidence": "medium",
+      "confidence": "high",
       "recurring": false,
       "id": "tamales-5k-run-2nd-annual-2026-12-19",
       "tags": [
@@ -31451,6 +31451,84 @@
       "tags": [
         "school",
         "weslaco"
+      ]
+    },
+    {
+      "title": "Candlelight: Tribute to Queen & The Beatles",
+      "description": "Candlelight concert tribute to Queen and The Beatles.",
+      "start": "2027-01-09T20:45:00-06:00",
+      "end": "",
+      "venue": "Historic Alonso Building",
+      "city": "Brownsville",
+      "address": "510 E St Charles St, Brownsville, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://concerts50.com/show/candlelight-tribute-to-queen-the-beatles-in-brownsville-tickets-jan-09-2027",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "Nyx (muse.ai Facebook-events agent)",
+      "county": "Cameron",
+      "confidence": "medium",
+      "recurring": false,
+      "id": "candlelight-tribute-to-queen-the-beatles-2027-01-09",
+      "tags": [
+        "brownsville",
+        "concerts"
+      ]
+    },
+    {
+      "title": "Candlelight: Tribute to Juan Gabriel on Strings",
+      "description": "Candlelight concert tribute to Juan Gabriel performed on strings.",
+      "start": "2027-01-21T20:45:00-06:00",
+      "end": "",
+      "venue": "Historic Alonso Building",
+      "city": "Brownsville",
+      "address": "510 E St Charles St, Brownsville, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://feverup.com/m/491946",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "Nyx (muse.ai Facebook-events agent)",
+      "county": "Cameron",
+      "confidence": "medium",
+      "recurring": false,
+      "id": "candlelight-tribute-to-juan-gabriel-on-strings-2027-01-21",
+      "tags": [
+        "brownsville",
+        "concerts"
+      ]
+    },
+    {
+      "title": "McAllen International CarFest",
+      "description": "Multi-day car show and swap meet at the McAllen Convention Center.",
+      "start": "2027-02-05T16:00:00-06:00",
+      "end": "2027-02-07T18:00:00-06:00",
+      "venue": "McAllen Convention Center",
+      "city": "McAllen",
+      "address": "700 Convention Center Blvd, McAllen, TX",
+      "category": "other",
+      "price": "",
+      "url": "https://www.mcallencarfest.com/swap-meet-application",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "Nyx (muse.ai Facebook-events agent)",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "id": "mcallen-international-carfest-2027-02-05",
+      "tags": [
+        "mcallen",
+        "other"
       ]
     }
   ]
