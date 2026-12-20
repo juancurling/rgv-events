@@ -43021,6 +43021,84 @@
         "concerts",
         "mcallen"
       ]
+    },
+    {
+      "id": "texas-citrus-fiesta-5k-2027-01-30",
+      "title": "Texas Citrus Fiesta 5K",
+      "description": "",
+      "start": "2027-01-30T08:00:00-06:00",
+      "end": "",
+      "venue": "Mission Hike and Bike Trails",
+      "city": "Mission",
+      "address": "Mission Hike and Bike Trails, Mission, TX",
+      "category": "run",
+      "price": "",
+      "url": "https://runsignup.com/Race/TX/Mission/TexasCitrusFiesta5k",
+      "image": "",
+      "source": "WebSearch — weekly sweep 2026-12-20",
+      "organization": "",
+      "county": "Hidalgo",
+      "sponsorship": false,
+      "booth": true,
+      "verified": true,
+      "confidence": "high",
+      "recurring": false,
+      "tags": [
+        "mission",
+        "run"
+      ]
+    },
+    {
+      "id": "valley-symphony-orchestra-voices-of-courage-2027-03-12",
+      "title": "Valley Symphony Orchestra: Voices of Courage",
+      "description": "",
+      "start": "2027-03-12T20:00:00-05:00",
+      "end": "",
+      "venue": "McAllen Performing Arts Center",
+      "city": "McAllen",
+      "address": "McAllen Performing Arts Center, McAllen, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://irp.cdn-website.com/379c8fbb/files/uploaded/VSO_FY27_PIE_KBYG.pdf",
+      "image": "",
+      "source": "WebSearch — weekly sweep 2026-12-20",
+      "organization": "",
+      "county": "Hidalgo",
+      "sponsorship": false,
+      "booth": false,
+      "verified": true,
+      "confidence": "high",
+      "recurring": false,
+      "tags": [
+        "concerts",
+        "mcallen"
+      ]
+    },
+    {
+      "id": "valley-symphony-orchestra-spartacus-2027-04-16",
+      "title": "Valley Symphony Orchestra: Spartacus",
+      "description": "",
+      "start": "2027-04-16T20:00:00-05:00",
+      "end": "",
+      "venue": "McAllen Performing Arts Center",
+      "city": "McAllen",
+      "address": "McAllen Performing Arts Center, McAllen, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://irp.cdn-website.com/379c8fbb/files/uploaded/VSO_FY27_PIE_KBYG.pdf",
+      "image": "",
+      "source": "WebSearch — weekly sweep 2026-12-20",
+      "organization": "",
+      "county": "Hidalgo",
+      "sponsorship": false,
+      "booth": false,
+      "verified": true,
+      "confidence": "high",
+      "recurring": false,
+      "tags": [
+        "concerts",
+        "mcallen"
+      ]
     }
   ]
 }
