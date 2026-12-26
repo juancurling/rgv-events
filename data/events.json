@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "title": "“Pharr: Packed with History” Exhibit",
@@ -47700,6 +47700,162 @@
       "tags": [
         "mcallen",
         "other"
+      ]
+    },
+    {
+      "id": "buena-vida-farmers-market-thu-and-fri-2026-12-25",
+      "title": "Buena Vida Farmers Market (Thu and Fri)",
+      "description": "",
+      "start": "2026-12-25T16:00:00-06:00",
+      "end": "2026-12-25T18:00:00-06:00",
+      "venue": "Buena Vida Farmers Market",
+      "city": "Mission",
+      "address": "Buena Vida Farmers Market, Mission, TX",
+      "category": "farmers-market",
+      "price": "",
+      "url": "https://rgvthisweek.com/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "farmers-market",
+        "mission"
+      ]
+    },
+    {
+      "id": "friday-night-market-at-backyard-eatery-2026-12-25",
+      "title": "Friday Night Market at Backyard Eatery",
+      "description": "",
+      "start": "2026-12-25T18:00:00-06:00",
+      "end": "2026-12-25T22:00:00-06:00",
+      "venue": "Backyard Eatery",
+      "city": "Donna",
+      "address": "Backyard Eatery, Donna, TX",
+      "category": "farmers-market",
+      "price": "",
+      "url": "https://rgvthisweek.com/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "donna",
+        "farmers-market"
+      ]
+    },
+    {
+      "id": "pharr-food-truck-park-weekend-market-2026-12-25",
+      "title": "Pharr Food Truck Park Weekend Market",
+      "description": "",
+      "start": "2026-12-25T18:00:00-06:00",
+      "end": "2026-12-26T01:00:00-06:00",
+      "venue": "Pharr International Food Truck Park",
+      "city": "Pharr",
+      "address": "Pharr International Food Truck Park, Pharr, TX",
+      "category": "farmers-market",
+      "price": "",
+      "url": "https://rgvthisweek.com/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "farmers-market",
+        "pharr"
+      ]
+    },
+    {
+      "id": "pozole-poes-a-pl-tica-2026-12-26",
+      "title": "Pozole, Poesía, & Plática",
+      "description": "",
+      "start": "2026-12-26T18:00:00-06:00",
+      "end": "2026-12-26T20:00:00-06:00",
+      "venue": "Rose Leaf Coffee Shop",
+      "city": "McAllen",
+      "address": "721 W. Dove, McAllen, TX",
+      "category": "other",
+      "price": "",
+      "url": "https://www.mcallennext.com/blog/this-weekend-in-mcallen",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "mcallen",
+        "other"
+      ]
+    },
+    {
+      "id": "world-birding-center-birding-tours-2026-12-26",
+      "title": "World Birding Center Birding Tours",
+      "description": "",
+      "start": "2026-12-26T08:30:00-06:00",
+      "end": "2026-12-26T10:30:00-06:00",
+      "venue": "Estero Llano Grande State Park",
+      "city": "Weslaco",
+      "address": "Estero Llano Grande State Park, Weslaco, TX",
+      "category": "other",
+      "price": "",
+      "url": "https://rgvthisweek.com/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "other",
+        "weslaco"
+      ]
+    },
+    {
+      "id": "world-birding-center-birding-tours-2026-12-27",
+      "title": "World Birding Center Birding Tours",
+      "description": "",
+      "start": "2026-12-27T08:30:00-06:00",
+      "end": "2026-12-27T10:30:00-06:00",
+      "venue": "Estero Llano Grande State Park",
+      "city": "Weslaco",
+      "address": "Estero Llano Grande State Park, Weslaco, TX",
+      "category": "other",
+      "price": "",
+      "url": "https://rgvthisweek.com/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "other",
+        "weslaco"
       ]
     }
   ]
