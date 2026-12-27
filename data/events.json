@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
     {
       "title": "“Pharr: Packed with History” Exhibit",
@@ -47856,6 +47856,110 @@
       "tags": [
         "other",
         "weslaco"
+      ]
+    },
+    {
+      "id": "rio-grande-valley-woodcarvers-show-2027-01-23",
+      "title": "Rio Grande Valley Woodcarvers Show",
+      "description": "",
+      "start": "2027-01-23T09:00:00-06:00",
+      "end": "2027-01-24T17:00:00-06:00",
+      "venue": "Palm View Community Center",
+      "city": "McAllen",
+      "address": "3401 Jordan Road West, McAllen, TX",
+      "category": "shows",
+      "price": "",
+      "url": "https://www.fairsandfestivals.net/events/details/2027-rio-grande-valley-woodcarvers-show",
+      "image": "",
+      "source": "Weekly sweep (web research)",
+      "sponsorship": false,
+      "booth": true,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "mcallen",
+        "shows"
+      ]
+    },
+    {
+      "id": "world-ballet-company-the-sleeping-beauty-2027-03-07",
+      "title": "World Ballet Company: The Sleeping Beauty",
+      "description": "",
+      "start": "2027-03-07T19:30:00-06:00",
+      "end": "2027-03-07T19:30:00-06:00",
+      "venue": "McAllen Performing Arts Center",
+      "city": "McAllen",
+      "address": "McAllen Performing Arts Center, McAllen, TX",
+      "category": "shows",
+      "price": "",
+      "url": "https://mcallennext.com/",
+      "image": "",
+      "source": "Weekly sweep (web research)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "mcallen",
+        "shows"
+      ]
+    },
+    {
+      "id": "julieta-venegas-2027-03-27",
+      "title": "Julieta Venegas",
+      "description": "",
+      "start": "2027-03-27T20:00:00-05:00",
+      "end": "2027-03-27T20:00:00-05:00",
+      "venue": "McAllen Performing Arts Center",
+      "city": "McAllen",
+      "address": "McAllen Performing Arts Center, McAllen, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://mcallennext.com/",
+      "image": "",
+      "source": "Weekly sweep (web research)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "concerts",
+        "mcallen"
+      ]
+    },
+    {
+      "id": "brownsville-isd-superintendents-scholarship-golf-tournament-2027-03-12",
+      "title": "Brownsville ISD Superintendent's Scholarship Golf Tournament",
+      "description": "",
+      "start": "2027-03-12T08:00:00-05:00",
+      "end": "2027-03-12T08:00:00-05:00",
+      "venue": "River Bend Resort & Golf Club",
+      "city": "Brownsville",
+      "address": "River Bend Resort & Golf Club, Brownsville, TX",
+      "category": "nonprofit",
+      "price": "",
+      "url": "https://www.bisd.us/fs/pages/14073",
+      "image": "",
+      "source": "Weekly sweep (web research)",
+      "sponsorship": true,
+      "booth": false,
+      "verified": true,
+      "organization": "Brownsville ISD",
+      "county": "Cameron",
+      "confidence": "high",
+      "recurring": false,
+      "tags": [
+        "brownsville",
+        "nonprofit"
       ]
     }
   ]
