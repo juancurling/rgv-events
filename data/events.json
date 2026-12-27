@@ -47961,6 +47961,32 @@
         "brownsville",
         "nonprofit"
       ]
+    },
+    {
+      "id": "77-flea-market-2026-12-26",
+      "title": "77 Flea Market",
+      "description": "",
+      "start": "2026-12-26T05:00:00-06:00",
+      "end": "2026-12-26T18:00:00-06:00",
+      "venue": "77 Flea Market",
+      "city": "Brownsville",
+      "address": "5955 Frontage Rd, Brownsville, TX",
+      "category": "farmers-market",
+      "price": "",
+      "url": "https://rgvthisweek.com/venues/77-flea-market-brownsville",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Cameron",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "brownsville",
+        "farmers-market"
+      ]
     }
   ]
 }
