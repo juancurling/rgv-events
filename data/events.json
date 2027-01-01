@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "title": "“Pharr: Packed with History” Exhibit",
@@ -44791,11 +44791,11 @@
       ]
     },
     {
-      "id": "new-year-s-balloon-drop-celebration-2026-12-30",
+      "id": "new-year-s-balloon-drop-celebration-2026-12-31",
       "title": "New Year's Balloon Drop Celebration",
       "description": "",
-      "start": "2026-12-30T00:00:00-06:00",
-      "end": "2026-12-30T00:00:00-06:00",
+      "start": "2026-12-31T11:00:00-06:00",
+      "end": "2026-12-31T11:00:00-06:00",
       "venue": "Children's Museum of Brownsville",
       "city": "Brownsville",
       "address": "Children's Museum of Brownsville, Brownsville, TX",
@@ -49364,6 +49364,162 @@
       "tags": [
         "other",
         "weslaco"
+      ]
+    },
+    {
+      "id": "pharrmers-market-2026-12-31",
+      "title": "Pharrmers Market",
+      "description": "",
+      "start": "2026-12-31T08:00:00-06:00",
+      "end": "2026-12-31T08:00:00-06:00",
+      "venue": "Pharrmers Market",
+      "city": "Pharr",
+      "address": "Pharrmers Market, Pharr, TX",
+      "category": "farmers-market",
+      "price": "",
+      "url": "https://rgvthisweek.com/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "farmers-market",
+        "pharr"
+      ]
+    },
+    {
+      "id": "buena-vida-farmers-market-thu-and-fri-2026-12-31",
+      "title": "Buena Vida Farmers Market (Thu and Fri)",
+      "description": "",
+      "start": "2026-12-31T16:00:00-06:00",
+      "end": "2026-12-31T16:00:00-06:00",
+      "venue": "Buena Vida Farmers Market",
+      "city": "Mission",
+      "address": "Buena Vida Farmers Market, Mission, TX",
+      "category": "farmers-market",
+      "price": "",
+      "url": "https://rgvthisweek.com/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "farmers-market",
+        "mission"
+      ]
+    },
+    {
+      "id": "a-toast-to-tails-2027-02-05",
+      "title": "A Toast to Tails",
+      "description": "",
+      "start": "2027-02-05T17:30:00-06:00",
+      "end": "2027-02-05T17:30:00-06:00",
+      "venue": "Isla Grand Beach Resort",
+      "city": "South Padre Island",
+      "address": "500 Padre Blvd, South Padre Island, TX",
+      "category": "nonprofit",
+      "price": "",
+      "url": "https://www.zeffy.com/en-US/ticketing/a-toast-to-tails",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Cameron",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "nonprofit",
+        "south-padre-island"
+      ]
+    },
+    {
+      "id": "josh-turner-los-fresnos-rodeo-kick-off-concert-with-southern-ashes-2027-02-18",
+      "title": "Josh Turner - Los Fresnos Rodeo Kick-Off Concert with Southern Ashes",
+      "description": "",
+      "start": "2027-02-18T19:00:00-06:00",
+      "end": "2027-02-18T19:00:00-06:00",
+      "venue": "Los Fresnos Rodeo Grounds",
+      "city": "Los Fresnos",
+      "address": "Los Fresnos Rodeo Grounds, Los Fresnos, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://rgvthisweek.com/?date=2027-02-17",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Cameron",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "concerts",
+        "los-fresnos"
+      ]
+    },
+    {
+      "id": "americana-women-in-harlingen-2027-02-18",
+      "title": "Americana Women in Harlingen",
+      "description": "",
+      "start": "2027-02-18T19:30:00-06:00",
+      "end": "2027-02-18T19:30:00-06:00",
+      "venue": "Gloria G. Canales Auditorium (Harlingen Municipal Auditorium)",
+      "city": "Harlingen",
+      "address": "Gloria G. Canales Auditorium (Harlingen Municipal Auditorium), Harlingen, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://rgvthisweek.com/?date=2027-02-17",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Cameron",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "concerts",
+        "harlingen"
+      ]
+    },
+    {
+      "id": "aaron-watson-los-fresnos-rodeo-saturday-concert-2027-02-20",
+      "title": "Aaron Watson - Los Fresnos Rodeo Saturday Concert",
+      "description": "",
+      "start": "2027-02-20T21:30:00-06:00",
+      "end": "2027-02-20T21:30:00-06:00",
+      "venue": "Los Fresnos Rodeo Grounds",
+      "city": "Los Fresnos",
+      "address": "Los Fresnos Rodeo Grounds, Los Fresnos, TX",
+      "category": "concerts",
+      "price": "",
+      "url": "https://rgvthisweek.com/?date=2027-02-17",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": false,
+      "verified": false,
+      "organization": "",
+      "county": "Cameron",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "concerts",
+        "los-fresnos"
       ]
     }
   ]
