@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "title": "“Pharr: Packed with History” Exhibit",
@@ -49520,6 +49520,58 @@
       "tags": [
         "concerts",
         "los-fresnos"
+      ]
+    },
+    {
+      "id": "carne-asada-championship-2027-2027-02-06",
+      "title": "Carne Asada Championship 2027",
+      "description": "",
+      "start": "2027-02-06T12:00:00-06:00",
+      "end": "2027-02-06T23:00:00-06:00",
+      "venue": "Casa Bentsen",
+      "city": "McAllen",
+      "address": "2900 S. Bentsen Rd., McAllen, TX",
+      "category": "city",
+      "price": "",
+      "url": "https://www.topboxtickets.com/past_events/carne-asada-championship-2027-mcallen-tx/",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": true,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "city",
+        "mcallen"
+      ]
+    },
+    {
+      "id": "smokin-on-the-rio-world-championship-bbq-cook-off-2027-02-12",
+      "title": "Smokin' on the Rio World Championship BBQ Cook-Off",
+      "description": "",
+      "start": "2027-02-12T19:00:00-06:00",
+      "end": "2027-02-13T19:00:00-06:00",
+      "venue": "RGV Livestock Show Grounds",
+      "city": "Mercedes",
+      "address": "1000 N. Texas Ave., Mercedes, TX",
+      "category": "city",
+      "price": "",
+      "url": "https://smokinontherio.com/rules",
+      "image": "",
+      "source": "Nyx (muse.ai Facebook-events agent)",
+      "sponsorship": false,
+      "booth": true,
+      "verified": false,
+      "organization": "",
+      "county": "Hidalgo",
+      "confidence": "medium",
+      "recurring": false,
+      "tags": [
+        "city",
+        "mercedes"
       ]
     }
   ]
